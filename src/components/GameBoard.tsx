@@ -15,6 +15,7 @@ import DecadeBackground from "./DecadeBackground";
 import MusicPlayer from "./MusicPlayer";
 import WarningsOverlay from "./WarningsOverlay";
 import SaveLoadPanel from "./SaveLoadPanel";
+import FeedbackButton from "./FeedbackButton";
 
 export default function GameBoard() {
   const year = useGameStore((s) => s.year);
@@ -42,6 +43,7 @@ export default function GameBoard() {
     return (
       <DecadeBackground>
         <StartScreen />
+        <FeedbackButton />
         <SaveLoadPanel />
         <DebugPanel />
       </DecadeBackground>
@@ -83,6 +85,7 @@ export default function GameBoard() {
       <GameOverScreen />
       <WarningsOverlay />
       <MusicPlayer />
+      <FeedbackButton />
       <SaveLoadPanel />
       <DebugPanel />
     </DecadeBackground>

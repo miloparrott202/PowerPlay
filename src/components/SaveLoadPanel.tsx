@@ -70,24 +70,24 @@ export default function SaveLoadPanel() {
 
   return (
     <>
-      {/* Toggle button */}
+      {/* Toggle button — bottom-right, left of debug button */}
       <button
         onClick={() => setOpen(!open)}
-        className="fixed top-2 right-4 z-40 px-3 py-1.5 rounded-lg bg-black/40 backdrop-blur-md border border-white/10 text-gray-400 text-xs font-mono hover:bg-white/10 hover:text-white transition-colors"
+        className="fixed bottom-4 right-16 z-40 w-10 h-10 rounded-full bg-gray-800 border border-gray-700 text-gray-400 text-xs font-mono flex items-center justify-center hover:bg-gray-700 transition-colors"
         title="Save / Load Game"
       >
-        {open ? "[x]" : "[S/L]"}
+        {open ? "x" : "S/L"}
       </button>
 
-      {/* Panel */}
+      {/* Panel — opens upward from bottom-right */}
       {open && (
-        <div className="fixed inset-0 z-40 flex items-start justify-end">
+        <div className="fixed inset-0 z-40 flex items-end justify-end">
           <div
             className="absolute inset-0 bg-black/40"
             onClick={() => setOpen(false)}
           />
 
-          <div className="relative z-10 w-80 mt-12 mr-4 glass-card bg-black/80 backdrop-blur-md border-white/15 p-4 space-y-4 animate-fade-in max-h-[80vh] overflow-y-auto">
+          <div className="relative z-10 w-80 mb-16 mr-4 glass-card bg-black/80 backdrop-blur-md border-white/15 p-4 space-y-4 animate-fade-in max-h-[70vh] overflow-y-auto">
             <h3 className="text-sm font-bold tracking-tight">Save / Load Game</h3>
 
             {/* Save section */}
