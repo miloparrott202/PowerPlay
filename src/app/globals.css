@@ -1,0 +1,67 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --bg-primary: #0a0a0f;
+  --bg-secondary: #12121a;
+  --bg-card: #1a1a2e;
+  --text-primary: #e8e8f0;
+  --text-secondary: #8888a0;
+  --accent-blue: #4a9eff;
+  --accent-green: #2dd4bf;
+  --accent-red: #f43f5e;
+  --accent-yellow: #fbbf24;
+  --accent-purple: #a78bfa;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  background: var(--bg-primary);
+  color: var(--text-primary);
+  font-family: "Helvetica Neue", Helvetica, Arial, sans-serif;
+}
+
+/* Transition duration utility for decade crossfade */
+.duration-1500 {
+  transition-duration: 1500ms;
+}
+
+/* Card glass effect */
+.glass-card {
+  @apply rounded-xl border border-white/10 bg-black/40 backdrop-blur-md;
+}
+
+/* Progress bar styling */
+.progress-bar {
+  @apply h-2 rounded-full overflow-hidden bg-white/10;
+}
+.progress-bar-fill {
+  @apply h-full rounded-full transition-all duration-500 ease-out;
+}
+
+/* Scrollbar styling */
+::-webkit-scrollbar { width: 6px; }
+::-webkit-scrollbar-track { background: transparent; }
+::-webkit-scrollbar-thumb { background: #333; border-radius: 3px; }
+::-webkit-scrollbar-thumb:hover { background: #555; }
+
+/* Tech tree node animations */
+.tech-node {
+  @apply transition-all duration-300;
+}
+.tech-node:hover {
+  @apply scale-[1.02];
+}
+.tech-node-locked {
+  @apply opacity-40 grayscale;
+}
+.tech-node-available {
+  @apply opacity-90 ring-2 ring-blue-400/50 cursor-pointer;
+}
+.tech-node-purchased {
+  @apply opacity-100 ring-2 ring-green-400/60;
+}
