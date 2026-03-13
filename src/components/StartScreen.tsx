@@ -18,7 +18,7 @@ export default function StartScreen() {
           <h1 className="text-5xl font-black tracking-tight bg-gradient-to-r from-cyan-400 via-blue-400 to-purple-400 bg-clip-text text-transparent">
             PowerPlay
           </h1>
-          <p className="text-gray-500 text-sm font-mono">
+          <p className="text-sm font-mono bg-gradient-to-r from-cyan-400 to-purple-400 bg-clip-text text-transparent">
             Energy Policy Simulator / 1950--2050
           </p>
         </div>
